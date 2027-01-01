@@ -1,13 +1,23 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Radar hackduck</title><style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%231c1c1a%27/%3E%3Cpath fill=%27%23fcfcfb%27 fill-rule=%27evenodd%27 d=%27M8 7h8a6.500 6.500 0 0 1 0 13h-3.500v5H8zM12.500 11v5H16a2.500 2.500 0 0 0 0-5z%27/%3E%3Ccircle cx=%2723%27 cy=%2722.500%27 r=%273%27 fill=%27%233987e5%27/%3E%3C/svg%3E"><title>Radar hackduck</title><style>@font-face { font-family: "Geist"; src: url(https://pedrogagliardi.com/fonts/Geist-Variable.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Geist Serif"; src: url(https://pedrogagliardi.com/fonts/GeistSerif-Regular.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+
 :root { color-scheme: light dark; --bg: #fcfcfb; --ink: #1c1c1a; --soft: #5f5e59; --line: #dddcd6; --accent: #2a78d6; }
 @media (prefers-color-scheme: dark) {
   :root { --bg: #1a1a19; --ink: #f0efea; --soft: #aeada6; --line: #3a3a37; --accent: #3987e5; }
 }
-body { margin: 0 auto; max-width: 1200px; padding: 24px 16px; background: var(--bg); color: var(--ink);
-  font: 15px/1.45 system-ui, sans-serif; }
-h1 { font-size: 24px; margin: 0 0 4px; }
+h1 { font-family: "Geist Serif", Georgia, serif; font-weight: 400; }
+/* The header of pedrogagliardi.com. Keep it the same as in the repository of that site. */
+.site-header { position: absolute; top: 0; left: 0; margin: 0; padding: 16px 20px; }
+.site-header a { display: inline-flex; align-items: center; gap: 8px; font: 600 14px/20px Geist, system-ui, sans-serif;
+  color: var(--ink); text-decoration: none; }
+.site-header a:hover { text-decoration: underline; }
+.site-header svg { display: block; flex: none; width: 20px; height: 20px; }
+.site-header circle { fill: #3987e5; }
+body { margin: 0 auto; max-width: 1200px; padding: 72px 20px 24px; background: var(--bg); color: var(--ink);
+  font: 15px/1.45 Geist, system-ui, sans-serif; }
+h1 { font-size: 32px; line-height: 1.15; margin: 0 0 6px; }
 h2 { font-size: 19px; margin: 40px 0 4px; }
 p, .soft { color: var(--soft); }
 .scroll { overflow-x: auto; }
@@ -24,7 +34,7 @@ svg { display: block; }
 polyline { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
 circle { fill: var(--accent); }
 </style></head><body>
-<p><a href="https://pedrogagliardi.com">← pedrogagliardi.com</a></p>
+<header class="site-header"><a href="https://pedrogagliardi.com"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1c1c1a"/><path fill="#fcfcfb" fill-rule="evenodd" d="M8 7h8a6.500 6.500 0 0 1 0 13h-3.500v5H8zM12.500 11v5H16a2.500 2.500 0 0 0 0-5z"/><circle cx="23" cy="22.500" r="3"/></svg>Inicio</a></header>
 <h1>Radar hackduck</h1>
 <p>Foto del 2027-01-01. Ganancia medida sobre 2 días.<br>
 <b>Probar</b>: vale una tarde esta semana. <b>Mirar</b>: todavía no, ver si sigue creciendo. <b>Descartar</b>: no es para mí, o huele a humo. El asterisco marca un anillo puesto por quien edita el radar.<br>Los anillos sin asterisco los puso un modelo que leyó solo la tarjeta de cada repo, sin abrir el código ni instalar nada. Las estrellas miden atención, no calidad ni uso.</p>
